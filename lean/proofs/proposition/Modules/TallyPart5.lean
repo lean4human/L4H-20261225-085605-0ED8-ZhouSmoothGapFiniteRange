@@ -1,10 +1,14 @@
-import Trial
+import Totals
+import Join
+import RankCell48
+import RankCell49
+import RankCell50
+import RankCell51
+import RankCell52
+import RankCell53
+import RankCell54
+import RankCell55
 namespace Smooth
-theorem cell11 : Nat.count Nat.Prime 50331650 = Nat.count Nat.Prime 46137346 + 237010 := by
-  have h : population (bitmap smallPrimes 46137346 22) 22 = 237010 := by decide +kernel
-  exact (count_block smallPrimes smallPrimes_ok 13600 divisors 46137346 22 (by decide) (by decide)).trans (congrArg (Nat.count Nat.Prime 46137346 + ·) h)
-
-theorem cell12 : Nat.count Nat.Prime 54525954 = Nat.count Nat.Prime 50331650 + 235787 := by
-  have h : population (bitmap smallPrimes 50331650 22) 22 = 235787 := by decide +kernel
-  exact (count_block smallPrimes smallPrimes_ok 13600 divisors 50331650 22 (by decide) (by decide)).trans (congrArg (Nat.count Nat.Prime 50331650 + ·) h)
+theorem chunk6 : Nat.count Nat.Prime 58720258 = Nat.count Nat.Prime 50331650 + 470839 :=
+  (joinExact 470839 cell55 (joinExact 412264 cell54 (joinExact 353428 cell53 (joinExact 294592 cell52 (joinExact 235787 cell51 (joinExact 177062 cell50 (joinExact 118097 cell49 cell48 (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide))
 end Smooth

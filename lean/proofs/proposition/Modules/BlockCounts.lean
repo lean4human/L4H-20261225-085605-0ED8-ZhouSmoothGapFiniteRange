@@ -1,3 +1,6 @@
+import Totals
+import Join
+import Trial
 import TallyPart0
 import TallyPart1
 import TallyPart2
@@ -20,7 +23,6 @@ import TallyPart18
 import TallyPart19
 import TallyPart20
 namespace Smooth
-theorem enough : 10^7 ≤ Nat.count Nat.Prime 180355074 := by
-  rw [cell42,cell41,cell40,cell39,cell38,cell37,cell36,cell35,cell34,cell33,cell32,cell31,cell30,cell29,cell28,cell27,cell26,cell25,cell24,cell23,cell22,cell21,cell20,cell19,cell18,cell17,cell16,cell15,cell14,cell13,cell12,cell11,cell10,cell9,cell8,cell7,cell6,cell5,cell4,cell3,cell2,cell1,cell0]
-  omega
+theorem enough : 10^7 ≤ Nat.count Nat.Prime 180355074 :=
+  rankFloor (joinExact 10049037 chunk21 (joinExact 9828029 chunk20 (joinExact 9385401 chunk19 (joinExact 8941800 chunk18 (joinExact 8497121 chunk17 (joinExact 8051033 chunk16 (joinExact 7603553 chunk15 (joinExact 7154632 chunk14 (joinExact 6704095 chunk13 (joinExact 6251983 chunk12 (joinExact 5797406 chunk11 (joinExact 5341196 chunk10 (joinExact 4882806 chunk9 (joinExact 4421818 chunk8 (joinExact 3957809 chunk7 (joinExact 3490654 chunk6 (joinExact 3019815 chunk5 (joinExact 2544401 chunk4 (joinExact 2063689 chunk3 (joinExact 1575661 chunk2 (joinExact 1077871 chunk1 chunk0 (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)) (by decide)
 end Smooth

@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.Data.Nat.Bitwise
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.NormNum
 namespace Smooth
 
 def lane (x p w : ℕ) := (x >>> p) % 2^w

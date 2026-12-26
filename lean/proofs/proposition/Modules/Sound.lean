@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.Data.Nat.Bitwise
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.NormNum
 -- Adapted from KHudali17/open-math-agents, commit 53b2c46f25c9a86da2e8b9760f73f50e8c012ee5
 -- reductions/oeis-a394660.R3.lean, Apache-2.0, https://www.apache.org/licenses/LICENSE-2.0
 -- Original credit @KHudali17 (claude-code, claude-opus-5-5).
